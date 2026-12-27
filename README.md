@@ -1,6 +1,6 @@
-<img src="./assets/diyar.svg" width="100%" alt="Diyar Kaya • @diyarkayaa — Ay ışığında bir göl ve orman gözetleme kulesi">
+<img src="./assets/diyar.svg" width="100%" alt="Diyar Kaya • @diyarkayaa — Gece şehrinin üzerinde ağından sallanan örümcek">
 
-<h3 align="center">Selam, ben Diyar 👋</h3>
+<h3 align="center">Selam, ben Diyar 🕸️</h3>
 
 <p align="center">Arayüzden sunucuya kadar web uygulamaları geliştiriyorum.</p>
 
