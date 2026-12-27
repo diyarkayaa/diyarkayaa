@@ -1,11 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580">
 <defs>
 <linearGradient id="sky" x2=".8" y2="1"><stop stop-color="#090911"/><stop offset=".56" stop-color="#310c21"/><stop offset="1" stop-color="#f21639"/></linearGradient>
 <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.8" fill="#070914"/></pattern>
-<clipPath id="crop"><rect width="1200" height="400" rx="16"/></clipPath>
+<clipPath id="crop"><rect width="1200" height="580" rx="16"/></clipPath>
 </defs>
 <style>
 @media(prefers-reduced-motion:no-preference){
+.rain{animation:fall .95s linear infinite}.slow{animation-duration:1.6s}
+@keyframes fall{to{transform:translate(-45px,150px)}}
+.badge{animation:glow 5s infinite}
+@keyframes glow{0%,35%,100%{fill:#311326}12%{fill:#ce1137}}
 #silk{transform-origin:898px -55px;animation:swing 5s ease-in-out infinite alternate}
 #web{animation:shine 4s ease-in-out infinite alternate}
 #word{animation:shift 6s infinite}
@@ -201,7 +205,7 @@
 <path d="M-16.0 251.0Q-0.7 274.3 17.7 253.4Q27.6 279.5 50.1 263.1Q54.0 290.7 79.6 279.7Q77.4 307.5 104.8 302.2Q96.6 328.9 124.5 329.8Q110.6 354.0 137.7 360.9Q118.9 381.5 143.7 394.2Q120.9 410.2 142.4 428.0"/>
 <path d="M-18.1 198.2Q2.4 229.5 27.2 201.4Q40.4 236.4 70.8 214.4Q76.0 251.5 110.4 236.6Q107.4 274.0 144.3 267.0Q133.2 302.8 170.7 303.9Q152.1 336.5 188.4 345.8Q163.1 373.5 196.5 390.5Q165.8 412.0 194.7 435.9"/>
 </g>
-<g id="silk">
+<g class="rain " stroke="#ffecdd" opacity="0.21" stroke-width="2"><path transform="translate(0 -150)" d="M309 66l-6 20M207 83l-6 20M1173 43l-6 20M55 105l-6 20M833 19l-6 20M211 32l-6 20M653 121l-6 20M1189 115l-6 20M843 53l-6 20M409 81l-6 20M1280 85l-6 20M673 109l-6 20M189 132l-6 20M1007 103l-6 20M166 52l-6 20M1173 62l-6 20M71 51l-6 20M193 21l-6 20M389 64l-6 20M580 78l-6 20M525 41l-6 20M1277 30l-6 20"/><path transform="translate(0 0)" d="M309 66l-6 20M207 83l-6 20M1173 43l-6 20M55 105l-6 20M833 19l-6 20M211 32l-6 20M653 121l-6 20M1189 115l-6 20M843 53l-6 20M409 81l-6 20M1280 85l-6 20M673 109l-6 20M189 132l-6 20M1007 103l-6 20M166 52l-6 20M1173 62l-6 20M71 51l-6 20M193 21l-6 20M389 64l-6 20M580 78l-6 20M525 41l-6 20M1277 30l-6 20"/><path transform="translate(0 150)" d="M309 66l-6 20M207 83l-6 20M1173 43l-6 20M55 105l-6 20M833 19l-6 20M211 32l-6 20M653 121l-6 20M1189 115l-6 20M843 53l-6 20M409 81l-6 20M1280 85l-6 20M673 109l-6 20M189 132l-6 20M1007 103l-6 20M166 52l-6 20M1173 62l-6 20M71 51l-6 20M193 21l-6 20M389 64l-6 20M580 78l-6 20M525 41l-6 20M1277 30l-6 20"/><path transform="translate(0 300)" d="M309 66l-6 20M207 83l-6 20M1173 43l-6 20M55 105l-6 20M833 19l-6 20M211 32l-6 20M653 121l-6 20M1189 115l-6 20M843 53l-6 20M409 81l-6 20M1280 85l-6 20M673 109l-6 20M189 132l-6 20M1007 103l-6 20M166 52l-6 20M1173 62l-6 20M71 51l-6 20M193 21l-6 20M389 64l-6 20M580 78l-6 20M525 41l-6 20M1277 30l-6 20"/></g><g class="rain slow" stroke="#ffecdd" opacity="0.10999999999999999" stroke-width="1"><path transform="translate(0 -150)" d="M47 68l-6 20M479 56l-6 20M1175 60l-6 20M114 3l-6 20M1264 76l-6 20M572 35l-6 20M687 114l-6 20M313 70l-6 20M1138 110l-6 20M320 42l-6 20M831 30l-6 20M256 148l-6 20M877 88l-6 20M458 29l-6 20M1244 13l-6 20M1063 49l-6 20M893 44l-6 20M352 20l-6 20M235 75l-6 20M4 80l-6 20M823 117l-6 20M1086 13l-6 20"/><path transform="translate(0 0)" d="M47 68l-6 20M479 56l-6 20M1175 60l-6 20M114 3l-6 20M1264 76l-6 20M572 35l-6 20M687 114l-6 20M313 70l-6 20M1138 110l-6 20M320 42l-6 20M831 30l-6 20M256 148l-6 20M877 88l-6 20M458 29l-6 20M1244 13l-6 20M1063 49l-6 20M893 44l-6 20M352 20l-6 20M235 75l-6 20M4 80l-6 20M823 117l-6 20M1086 13l-6 20"/><path transform="translate(0 150)" d="M47 68l-6 20M479 56l-6 20M1175 60l-6 20M114 3l-6 20M1264 76l-6 20M572 35l-6 20M687 114l-6 20M313 70l-6 20M1138 110l-6 20M320 42l-6 20M831 30l-6 20M256 148l-6 20M877 88l-6 20M458 29l-6 20M1244 13l-6 20M1063 49l-6 20M893 44l-6 20M352 20l-6 20M235 75l-6 20M4 80l-6 20M823 117l-6 20M1086 13l-6 20"/><path transform="translate(0 300)" d="M47 68l-6 20M479 56l-6 20M1175 60l-6 20M114 3l-6 20M1264 76l-6 20M572 35l-6 20M687 114l-6 20M313 70l-6 20M1138 110l-6 20M320 42l-6 20M831 30l-6 20M256 148l-6 20M877 88l-6 20M458 29l-6 20M1244 13l-6 20M1063 49l-6 20M893 44l-6 20M352 20l-6 20M235 75l-6 20M4 80l-6 20M823 117l-6 20M1086 13l-6 20"/></g><g id="silk">
 <path d="M898 -80V158" stroke="#fff" stroke-width="3"/>
 <g transform="translate(898 191)" fill="#080914">
 <g id="legs"><path d="M-9 -15L-46 -45 -51 -98 -58 -38 -17 0M-15 -5L-67 -24 -90 -68 -78 -14 -18 9M-14 3L-74 13 -93 66 -65 24 -11 17M-8 11L-50 42 -41 90 -39 48 0 20"/></g>
@@ -233,4 +237,7 @@
 <path transform="translate(584.0 0)" fill="#fff5e6" stroke="#080914" stroke-width="6" paint-order="stroke" fill-rule="evenodd" d="M0 100L19 0H55L74 100H48L46 81H27L25 100ZM30 61H43L36 21Z"/>
 </g>
 <path d="M0 133L657 111 48 146 73 135Z" fill="#ff2445"/>
-</g></g></svg>
+</g>
+<path fill="#080914" d="M0 398H1200V580H0Z"/>
+<path d="M50 403H1150" stroke="#e31a41" stroke-width="3"/>
+<text x="600" y="458" fill="#fff4e9" font-family="sans-serif" font-size="33" font-weight="bold" text-anchor="middle">Selam, ben Diyar. Web uygulamaları geliştiriyorum.</text><g transform="translate(61 485)"><path class="badge" style="animation-delay:0s" fill="#311326" stroke="#fa2149" stroke-width="2" d="M10 0H198L188 56H0Z"/><text x="99" y="38" fill="#fff5ea" font-family="monospace" font-size="27" font-weight="bold" text-anchor="middle">TypeScript</text></g><g transform="translate(281 485)"><path class="badge" style="animation-delay:1s" fill="#311326" stroke="#fa2149" stroke-width="2" d="M10 0H198L188 56H0Z"/><text x="99" y="38" fill="#fff5ea" font-family="monospace" font-size="27" font-weight="bold" text-anchor="middle">JavaScript</text></g><g transform="translate(501 485)"><path class="badge" style="animation-delay:2s" fill="#311326" stroke="#fa2149" stroke-width="2" d="M10 0H198L188 56H0Z"/><text x="99" y="38" fill="#fff5ea" font-family="monospace" font-size="27" font-weight="bold" text-anchor="middle">PHP</text></g><g transform="translate(721 485)"><path class="badge" style="animation-delay:3s" fill="#311326" stroke="#fa2149" stroke-width="2" d="M10 0H198L188 56H0Z"/><text x="99" y="38" fill="#fff5ea" font-family="monospace" font-size="27" font-weight="bold" text-anchor="middle">C#</text></g><g transform="translate(941 485)"><path class="badge" style="animation-delay:4s" fill="#311326" stroke="#fa2149" stroke-width="2" d="M10 0H198L188 56H0Z"/><text x="99" y="38" fill="#fff5ea" font-family="monospace" font-size="27" font-weight="bold" text-anchor="middle">Python</text></g></g></svg>
