@@ -33,7 +33,7 @@ text{font-family:Arial,sans-serif;font-weight:700;fill:#fff4e9}
 <g transform="rotate(180)"><path fill="#ffd34e" d="M-23 -24V-34Q-23 -47 0 -47T23 -34V-12Q23 -2 13 -2H-13Q-27 -2 -27 13V23H-34Q-47 23 -47 0T-34 -20H0V-24Z"/><circle cx="-12" cy="-35" r="4" fill="white"/></g>
 </g></g>
 <text text-anchor="middle" x="200" y="205" class="num" font-size="59" style="animation-delay:-0s">3</text><text text-anchor="middle" x="200" y="243" class="label">AÇIK DEPO</text>
-<text text-anchor="middle" x="600" y="205" class="num" font-size="59" style="animation-delay:-1s">8</text><text text-anchor="middle" x="600" y="243" class="label">SON BİR YILDA KATKI</text>
+<text text-anchor="middle" x="600" y="205" class="num" font-size="59" style="animation-delay:-1s">10</text><text text-anchor="middle" x="600" y="243" class="label">SON BİR YILDA KATKI</text>
 <path d="M400 162v82" stroke="#652033" stroke-width="2"/>
 <text text-anchor="middle" x="1000" y="205" class="num" font-size="59" style="animation-delay:-2s">1</text><text text-anchor="middle" x="1000" y="243" class="label">AKTİF GÜN</text>
 <path d="M800 162v82" stroke="#652033" stroke-width="2"/>
